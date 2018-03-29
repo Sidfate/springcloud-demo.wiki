@@ -1,9 +1,11 @@
 Welcome to the springcloud-demo wiki!
 
-* [Eureka](https://github.com/Sidfate/springcloud-demo/wiki/Eureka)
+* [Eureka 服务注册中心](https://github.com/Sidfate/springcloud-demo/wiki/Eureka)
 
-* [Ribbon](https://github.com/Sidfate/springcloud-demo/wiki/Ribbon)
+* [Ribbon 服务消费](https://github.com/Sidfate/springcloud-demo/wiki/Ribbon)
 
-* [Feign](https://github.com/Sidfate/springcloud-demo/wiki/Feign)
+* [Feign 服务消费](https://github.com/Sidfate/springcloud-demo/wiki/Feign)
 
-* [Hystric](https://github.com/Sidfate/springcloud-demo/wiki/Hystric)
+* [Hystric 断路器](https://github.com/Sidfate/springcloud-demo/wiki/Hystric)
+
+* [Zuul 网关](https://github.com/Sidfate/springcloud-demo/wiki/Zuul)
