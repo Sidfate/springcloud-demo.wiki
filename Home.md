@@ -11,3 +11,5 @@
 * [Zuul 网关](https://github.com/Sidfate/springcloud-demo/wiki/Zuul)
 
 * [Config 配置中心](https://github.com/Sidfate/springcloud-demo/wiki/Config)
+
+* [Bus 消息总线](https://github.com/Sidfate/springcloud-demo/wiki/Bus)
